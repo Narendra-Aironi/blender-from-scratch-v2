@@ -1,0 +1,376 @@
+object root 0 ROOT
+transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1
+inherit_parent_scale 1
+  object upper_torso 3 CONE
+  params 0.666667 0 0 1 0.8
+  material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+  transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.34202 -4.20075e-08 0.939692 0 0 -1 -4.47035e-08 0 0.939692 1.52895e-08 -0.34202 0 0 0 0 1 1 0 0 0 0 1.04 0 0 0 0 2.2 0 0 0 0 1
+  inherit_parent_scale 1
+    object lower_torso 3 CONE
+    params 0.666667 0 0 1 0.9
+    material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+    transform 1 0 0 0 0 1 0 0 0 0 1 0 -4.47035e-08 1.2 0 1 1 0 0 0 0 -1 -5.96046e-08 0 0 5.96046e-08 -1 0 0 0 0 1 -0.9 0 0 0 0 1.82 0 0 0 0 1.88 0 0 0 0 1
+    inherit_parent_scale 0
+      object lower_abdomnen 3 CONE
+      params 0 0 0.784314 1 0.8
+      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+      transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -1.1 0 1 -0.997564 -0.0697565 0 0 0.0697565 -0.997564 0 0 0 0 1 0 0 0 0 1 0.82 0 0 0 0 1 0 0 0 0 0.9 0 0 0 0 1
+      inherit_parent_scale 0
+        object left_upper_leg 3 CONE
+        params 0 0 0.784314 1 0.8
+        material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+        transform 1 0 0 0 0 1 0 0 0 0 1 0 -1.49012e-08 0.5 -0.6 1 -0.999835 0.000936892 0.0181512 0 0.00156962 -0.990488 0.137586 0 0.0181074 0.137592 0.990324 0 0 0 0 1 0.76 0 0 0 0 2.26 0 0 0 0 0.78 0 0 0 0 1
+        inherit_parent_scale 0
+        joint 5 right_leg 0 0.5 0 0.0871558 0 -0.996195 0 1 0 0
+        joint_orig_trans 1 0 0 0 0 1 0 0 0 0 1 0 -1.49012e-08 0.5 -0.6 1
+        joint_orig_rot -0.999835 0.000936892 0.0181512 0 0.00156962 -0.990488 0.137586 0 0.0181074 0.137592 0.990324 0 0 0 0 1
+        joint_angles 0 0
+          object left_knee 1 SPHERE
+          params 0 0 0.784314 1
+          material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+          transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -1.3 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.74 0 0 0 0 1 0 0 0 0 0.84 0 0 0 0 1
+          inherit_parent_scale 0
+          joint 8 right_knee 0 0 0 9.68575e-08 0 1 0 1 0 0
+          joint_orig_trans 1 0 0 0 0 1 0 0 0 0 1 0 0 -1.3 0 1
+          joint_orig_rot 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1
+          joint_angles 0 0
+            object Body53 3 CONE
+            params 0.666667 0 0 1 0.7
+            material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+            transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.2 -1 0 1 -0.970295 0.241922 3.87529e-08 0 -0.241922 -0.970295 -1.55429e-07 0 9.54792e-15 -1.15484e-07 1 0 0 0 0 1 0.72 0 0 0 0 1.64 0 0 0 0 0.78 0 0 0 0 1
+            inherit_parent_scale 0
+              object left_ankle 3 SPHERE
+              params 0.745098 0 0 1
+              material 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 10
+              transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0.9 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.58 0 0 0 0 0.66 0 0 0 0 0.62 0 0 0 0 1
+              inherit_parent_scale 0
+                object left_paw 3 CONE
+                params 0.666667 0 0 1 0.7
+                material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.3 0 -1.49012e-08 1 -0.0348997 0.99939 1.56195e-08 0 -0.99939 -0.0348996 -2.75891e-09 0 -3.72529e-09 -1.67638e-08 1 0 0 0 0 1 0.66 0 0 0 0 0.4 0 0 0 0 0.58 0 0 0 0 1
+                inherit_parent_scale 0
+                  object left_toes 3 SPHERE
+                  params 0.705882 0 0 1
+                  material 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                  transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0.2 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.48 0 0 0 0 0.76 0 0 0 0 0.5 0 0 0 0 1
+                  inherit_parent_scale 0
+                  endobject
+                endobject
+              endobject
+            endobject
+          endobject
+        endobject
+        object right_upper_leg 3 CONE
+        params 0 0 0.784314 1 0.8
+        material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+        transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.1 0.5 0.6 1 -0.99757 -0.0695654 -0.00364799 0 0.0695656 -0.997577 6.32703e-05 0 -0.00364355 -0.000190612 0.999993 0 0 0 0 1 0.62 0 0 0 0 2.34 0 0 0 0 0.72 0 0 0 0 1
+        inherit_parent_scale 0
+        joint 6 left_leg 0 0.5 0 -0.173648 0 0.984808 0 1 0 0
+        joint_orig_trans 1 0 0 0 0 1 0 0 0 0 1 0 -0.1 0.5 0.6 1
+        joint_orig_rot -0.99757 -0.0695654 -0.00364799 0 0.0695656 -0.997577 6.32703e-05 0 -0.00364355 -0.000190612 0.999993 0 0 0 0 1
+        joint_angles 0 0
+          object right_knee 1 SPHERE
+          params 0 0 0.784314 1
+          material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+          transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -1.3 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.7 0 0 0 0 0.72 0 0 0 0 0.76 0 0 0 0 1
+          inherit_parent_scale 0
+          joint 7 left_knee 0 0 0 -0.258819 0 0.965926 0 1 0 0
+          joint_orig_trans 1 0 0 0 0 1 0 0 0 0 1 0 0 -1.3 0 1
+          joint_orig_rot 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1
+          joint_angles 0 0
+            object right_lower_leg 1 CONE
+            params 0.666667 0 0 1 0.7
+            material 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+            transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.1 -0.9 0 1 0.990268 -0.139173 9.85075e-09 0 -0.139173 -0.990268 7.00917e-08 0 0 -7.07805e-08 -1 0 0 0 0 1 0.7 0 0 0 0 1.64 0 0 0 0 0.7 0 0 0 0 1
+            inherit_parent_scale 0
+              object Body65 1 SPHERE
+              params 0.705882 0 0 1
+              material 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+              transform 1 0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.6 0 0 0 0 0.6 0 0 0 0 0.6 0 0 0 0 1
+              inherit_parent_scale 0
+                object right_paw 3 CONE
+                params 0.666667 0 0 1 0.7
+                material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                transform 1 0 0 0 0 1 0 0 0 0 1 0 0.3 0 -1.49012e-08 1 -0.0348995 -0.999391 0 0 0.999391 -0.0348995 0 0 0 0 1 0 0 0 0 1 0.54 0 0 0 0 0.34 0 0 0 0 0.62 0 0 0 0 1
+                inherit_parent_scale 0
+                  object Body68 3 SPHERE
+                  params 0.705882 0 0 1
+                  material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.7 0.7 0.7 0.7 10
+                  transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0.1 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.48 0 0 0 0 0.68 0 0 0 0 0.52 0 0 0 0 1
+                  inherit_parent_scale 0
+                  endobject
+                endobject
+              endobject
+            endobject
+          endobject
+        endobject
+      endobject
+      object left_lower_plate 3 CONE
+      params 0 0 0.784314 1 0.9
+      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+      transform 1 0 0 0 0 1 0 0 0 0 1 0 1.52895e-08 0.0999999 -0.6 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.72 0 0 0 0 1.26 0 0 0 0 0.64 0 0 0 0 1
+      inherit_parent_scale 0
+      endobject
+      object right_lower_plate 3 CONE
+      params 0 0 0.784314 1 0.9
+      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+      transform 1 0 0 0 0 1 0 0 0 0 1 0 1.52895e-08 0.1 0.6 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.74 0 0 0 0 1.2 0 0 0 0 0.64 0 0 0 0 1
+      inherit_parent_scale 0
+      endobject
+    endobject
+    object top_torso 3 CYLINDER
+    params 0.666667 0 0 1
+    material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+    transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.8 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 0.6 0 0 0 0 2.18 0 0 0 0 1
+    inherit_parent_scale 0
+      object shoulders 3 CONE
+      params 0.666667 0 0 1 0.5
+      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+      transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.6 0 1 -1 -5.96046e-08 0 0 5.96046e-08 -1 0 0 0 0 1 0 0 0 0 1 1.06 0 0 0 0 0.6 0 0 0 0 2.18 0 0 0 0 1
+      inherit_parent_scale 0
+        object right_shoulder_joint 3 SPHERE
+        params 0.666667 0 0 1
+        material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+        transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.2 0.9 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.82 0 0 0 0 1.1 0 0 0 0 1.06 0 0 0 0 1
+        inherit_parent_scale 0
+        joint 2 right_shoulder_joint 0 0 0 -0.0871556 0 0.996195 0 1 0 1
+        joint_orig_trans 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.2 0.9 1
+        joint_orig_rot 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1
+        joint_angles 0 0
+          object left_upper_arm 3 CONE
+          params 0.666667 0 0 1 0.8
+          material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+          transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.8 0.5 1 0.990268 -1.49012e-08 0.139173 0 0.0383613 0.961261 -0.272955 0 -0.133782 0.275637 0.951907 0 0 0 0 1 0.54 0 0 0 0 1.48 0 0 0 0 0.6 0 0 0 0 1
+          inherit_parent_scale 0
+            object left_arm_shiny_plate 3 CYLINDER
+            params 0 0 0.784314 1
+            material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+            transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0.1 0 1 -0.927184 0 0.374607 0 -0.0130736 0.999391 -0.0323582 0 -0.374378 -0.0348995 -0.926619 0 0 0 0 1 0.58 0 0 0 0 1.14 0 0 0 0 0.6 0 0 0 0 1
+            inherit_parent_scale 0
+            endobject
+            object left_elbow_joint 3 SPHERE
+            params 0.705882 0 0 1
+            material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+            transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.8 0 1 1 0 0 0 0 0.882948 0.469472 0 0 -0.469472 0.882948 0 0 0 0 1 0.62 0 0 0 0 0.6 0 0 0 0 0.64 0 0 0 0 1
+            inherit_parent_scale 0
+            joint 4 right_elbow 0 0 0 1 0 0 0 0.173648 0.984808 1
+            joint_orig_trans 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.8 0 1
+            joint_orig_rot 1 0 0 0 0 0.882948 0.469472 0 0 -0.469472 0.882948 0 0 0 0 1
+            joint_angles 0 0
+              object left_lower_arm 3 CONE
+              params 0.666667 0 0 1 0.8
+              material 0.4 0.4 0.4 1 0.8 0.8 0.8 1 0.3 0.3 0.3 1 20
+              transform 1 0 0 0 0 1 0 0 0 0 1 0 0.1 -0.8 -0.1 1 -0.994522 -0.103956 -0.0109262 0 0.104274 -0.979373 -0.173077 0 0.00729155 -0.173268 0.984848 0 0 0 0 1 0.58 0 0 0 0 1.4 0 0 0 0 0.58 0 0 0 0 1
+              inherit_parent_scale 0
+                object left_wrist 3 CYLINDER
+                params 0 0 0.784314 1
+                material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0.8 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.54 0 0 0 0 0.22 0 0 0 0 0.52 0 0 0 0 1
+                inherit_parent_scale 0
+                  object left_palm 1 SPHERE
+                  params 0.666667 0 0 1
+                  material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                  transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0.2 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.52 0 0 0 0 0.38 0 0 0 0 0.56 0 0 0 0 1
+                  inherit_parent_scale 0
+                    object left_blaster 1 SPHERE
+                    params 0 0.74902 1 1
+                    material 0.7 0.7 0.7 0.7 0.9 0.9 0.9 0.9 0.9 0.9 0.9 0.9 5
+                    transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.4 0 0 0 0 0.42 0 0 0 0 0.4 0 0 0 0 1
+                    inherit_parent_scale 0
+                    endobject
+                    object left_thumb 1 BOX
+                    params 0.666667 0 0 1
+                    material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.7 0.7 0.7 0.7 10
+                    transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0.2 -0.2 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.0999999 0 0 0 0 0.4 0 0 0 0 0.0999999 0 0 0 0 1
+                    inherit_parent_scale 0
+                    endobject
+                    object left_fingers 1 BOX
+                    params 0.666667 0 0 1
+                    material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                    transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.1 0.2 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.0999999 0 0 0 0 0.58 0 0 0 0 0.4 0 0 0 0 1
+                    inherit_parent_scale 0
+                    endobject
+                  endobject
+                endobject
+              endobject
+            endobject
+          endobject
+        endobject
+        object right_shoulder_joint 3 SPHERE
+        params 0.666667 0 0 1
+        material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+        transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.2 -0.9 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.84 0 0 0 0 1.08 0 0 0 0 0.96 0 0 0 0 1
+        inherit_parent_scale 0
+        joint 1 left_shoulder_joint 0 0 0 -0.173648 0 0.984808 0 1 0 1
+        joint_orig_trans 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.2 -0.9 1
+        joint_orig_rot 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1
+        joint_angles 0 0
+          object right_upper_arm 3 CONE
+          params 0.666667 0 0 1 0.8
+          material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+          transform 1 0 0 0 0 1 0 0 0 0 1 0 0.7 -0.7 -0.2 1 0.531325 0.802443 0.271622 0 -0.843464 0.531024 0.0811309 0 -0.0791347 -0.27221 0.958979 0 0 0 0 1 0.48 0 0 0 0 2.02 0 0 0 0 0.6 0 0 0 0 1
+          inherit_parent_scale 0
+            object right_shiny_plate 2 CYLINDER
+            params 0 0 0.784314 1
+            material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+            transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -1.49012e-08 0 1 0.994522 -1.11147e-08 0.104529 0 1.11759e-08 1 0 0 -0.104529 1.1682e-09 0.994522 0 0 0 0 1 0.48 0 0 0 0 1.2 0 0 0 0 0.6 0 0 0 0 1
+            inherit_parent_scale 0
+              object right_elbow 3 SPHERE
+              params 0.666667 0 0 1
+              material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+              transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -1 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.5 0 0 0 0 0.48 0 0 0 0 0.52 0 0 0 0 1
+              inherit_parent_scale 0
+              joint 3 left_elbow 0 0 0 1 0 0 0 -0.0871556 -0.996195 1
+              joint_orig_trans 1 0 0 0 0 1 0 0 0 0 1 0 0 -1 0 1
+              joint_orig_rot 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1
+              joint_angles 0 0
+                object right_lower_arm 3 CONE
+                params 0.666667 0 0 1 0.6
+                material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                transform 1 0 0 0 0 1 0 0 0 0 1 0 0.4 -0.5 1.49012e-08 1 -0.78801 -0.615661 0 0 0.615661 -0.78801 0 0 0 0 1 0 0 0 0 1 0.48 0 0 0 0 1.42 0 0 0 0 0.62 0 0 0 0 1
+                inherit_parent_scale 0
+                  object right_wrist 3 CYLINDER
+                  params 0 0 0.784314 1
+                  material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                  transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0.8 0 1 -0.982684 -0.17101 0.0713205 0 -0.172697 0.984807 -0.0181512 0 -0.0671329 -0.0301537 -0.997288 0 0 0 0 1 0.4 0 0 0 0 -0.16 0 0 0 0 0.48 0 0 0 0 1
+                  inherit_parent_scale 0
+                    object right_palm 3 SPHERE
+                    params 0.666667 0 0 1
+                    material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                    transform 1 0 0 0 0 1 0 0 0 0 1 0 0 -0.1 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.4 0 0 0 0 0.34 0 0 0 0 0.44 0 0 0 0 1
+                    inherit_parent_scale 0
+                      object right_thumb 3 CONE
+                      params 0.666667 0 0 1 0.7
+                      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.7 0.7 0.7 0.7 7
+                      transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.1 -1.49012e-08 0.2 1 0.141754 0.952206 0.270571 0 0.000158016 -0.273353 0.961914 0 0.989902 -0.136313 -0.0389 0 0 0 0 1 0.14 0 0 0 0 0.34 0 0 0 0 0.12 0 0 0 0 1
+                      inherit_parent_scale 0
+                      endobject
+                      object right_infingers 3 CONE
+                      params 0.666667 0 0 1 0.8
+                      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.7 0.7 0.7 0.7 8
+                      transform 1 0 0 0 0 1 0 0 0 0 1 0 -1.49012e-08 -0.1 0 1 -0.86254 0.302333 -0.405733 0 -0.353114 -0.933979 0.0547229 0 -0.362401 0.190471 0.912353 0 0 0 0 1 0.18 0 0 0 0 0.34 0 0 0 0 0.28 0 0 0 0 1
+                      inherit_parent_scale 0
+                      endobject
+                      object right_index_finger 3 CONE
+                      params 0.666667 0 0 1 0.5
+                      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                      transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.0883194 -0.0778017 0.156878 1 0.710244 -0.133782 0.691127 0 -0.240503 -0.968816 0.0596218 0 0.661598 -0.208564 -0.72027 0 0 0 0 1 0.12 0 0 0 0 0.82 0 0 0 0 0.12 0 0 0 0 1
+                      inherit_parent_scale 0
+                      endobject
+                      object Body77 3 CYLINDER
+                      params 0.666667 0 0 1
+                      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+                      transform 1 0 0 0 0 1 0 0 0 0 1 0 0.0116806 -0.177802 -0.143123 1 0.988189 -0.145571 0.0478639 0 0.13559 0.976162 0.169484 0 -0.0713948 -0.160992 0.98437 0 0 0 0 1 0.0599999 0 0 0 0 0.46 0 0 0 0 0.0599999 0 0 0 0 1
+                      inherit_parent_scale 0
+                      endobject
+                    endobject
+                  endobject
+                endobject
+              endobject
+            endobject
+          endobject
+        endobject
+        object neck 3 CONE
+        params 0.745098 0 0 1 0.4
+        material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 5
+        transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0.4 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.56 0 0 0 0 0.28 0 0 0 0 1.16 0 0 0 0 1
+        inherit_parent_scale 0
+          object head 1 SPHERE
+          params 0.666667 0 0 1
+          material 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 0.7 0.7 0.7 0.7 10
+          transform 1 0 0 0 0 1 0 0 0 0 1 0 -8.15439e-09 0.7 -1.0287e-07 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.22 0 0 0 0 1.52 0 0 0 0 1.26 0 0 0 0 1
+          inherit_parent_scale 0
+          joint 0 86 0 -0.4 0 0.173648 0 0.984808 0 1 0 1
+          joint_orig_trans 1 0 0 0 0 1 0 0 0 0 1 0 -8.15439e-09 0.7 -1.0287e-07 1
+          joint_orig_rot 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1
+          joint_angles 0 0
+            object eye1 1 SPHERE
+            params 1 1 1 1
+            material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+            transform 1 0 0 0 0 1 0 0 0 0 1 0 0.5 0.1 0.2 1 0.989074 -0.103956 0.104528 0 0.0434888 0.88324 0.4669 0 -0.140861 -0.457253 0.878111 0 0 0 0 1 0.16 0 0 0 0 0.34 0 0 0 0 0.24 0 0 0 0 1
+            inherit_parent_scale 0
+            endobject
+            object eye2 3 SPHERE
+            params 1 1 1 1
+            material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+            transform 1 0 0 0 0 1 0 0 0 0 1 0 0.4 0.1 -0.2 1 1 0 0 0 0 0.766044 -0.642788 0 0 0.642788 0.766044 0 0 0 0 1 0.32 0 0 0 0 0.4 0 0 0 0 0.26 0 0 0 0 1
+            inherit_parent_scale 0
+            endobject
+          endobject
+        endobject
+      endobject
+      object spider_head 3 SPHERE
+      params 0 0 0 1
+      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+      transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.5 0.2 0.1 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.0999999 0 0 0 0 0.22 0 0 0 0 0.14 0 0 0 0 1
+      inherit_parent_scale 0
+        object spider_body 3 SPHERE
+        params 0 0 0 1
+        material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+        transform 1 0 0 0 0 1 0 0 0 0 1 0 0.0770409 0.2 0.00404824 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.24 0 0 0 0 0.56 0 0 0 0 0.18 0 0 0 0 1
+        inherit_parent_scale 0
+          object spider_leg1 1 CYLINDER
+          params 0 0 0 1
+          material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+          transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.0531128 0.2 0.233038 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.0399999 0 0 0 0 0.32 0 0 0 0 0.0399999 0 0 0 0 1
+          inherit_parent_scale 0
+          endobject
+          object spider_thigh1 1 CYLINDER
+          params 0 0 0 1
+          material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+          transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.0531127 1.04308e-07 0.133038 1 0.997564 -0.0697565 0 0 0.0145032 0.207405 0.978148 0 -0.0682321 -0.975765 0.207912 0 0 0 0 1 0.0399999 0 0 0 0 0.24 0 0 0 0 0.0399999 0 0 0 0 1
+          inherit_parent_scale 0
+          endobject
+          object spider_leg2 1 CYLINDER
+          params 0 0 0 1
+          material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+          transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.0531128 0.2 -0.266962 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.04 0 0 0 0 0.36 0 0 0 0 0.04 0 0 0 0 1
+          inherit_parent_scale 0
+            object Body59 1 CYLINDER
+            params 0 0 0 1
+            material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+            transform 1 0 0 0 0 1 0 0 0 0 1 0 0.0159151 -0.5 -0.00835861 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.0999999 0 0 0 0 0.34 0 0 0 0 0.0399999 0 0 0 0 1
+            inherit_parent_scale 0
+              object Body60 3 CYLINDER
+              params 0 0 0 1
+              material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+              transform 1 0 0 0 0 1 0 0 0 0 1 0 0.0183265 0.2 0.173827 1 0.999391 0.0348994 0 0 -0.0119363 0.341812 0.939692 0 0.0327947 -0.93912 0.34202 0 0 0 0 1 0.14 0 0 0 0 0.34 0 0 0 0 0.0599999 0 0 0 0 1
+              inherit_parent_scale 0
+              endobject
+            endobject
+          endobject
+          object Body53 3 CYLINDER
+          params 0 0 0 1
+          material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+          transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.0531127 1.3411e-07 -0.166962 1 1 0 0 0 0 0.309017 -0.951056 0 0 0.951056 0.309017 0 0 0 0 1 0.0800001 0 0 0 0 0.22 0 0 0 0 0.0400001 0 0 0 0 1
+          inherit_parent_scale 0
+          endobject
+        endobject
+        object spider_leg3 1 CYLINDER
+        params 0 0 0 1
+        material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+        transform 1 0 0 0 0 1 0 0 0 0 1 0 0.0770409 -0.1 0.204048 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.16 0 0 0 0 0.32 0 0 0 0 0.0399999 0 0 0 0 1
+        inherit_parent_scale 0
+        endobject
+        object spider_thigh3 1 CYLINDER
+        params 0 0 0 1
+        material 0.3 0.3 0.3 1 0.5 0.5 0.5 1 0.6 0.6 0.6 1 50
+        transform 1 0 0 0 0 1 0 0 0 0 1 0 0.0770409 0.1 0.104048 1 1 0 1.86265e-09 0 0 0.406737 -0.913545 0 0 0.913545 0.406737 0 0 0 0 1 0.16 0 0 0 0 0.24 0 0 0 0 0.0599999 0 0 0 0 1
+        inherit_parent_scale 0
+        endobject
+      endobject
+    endobject
+    object right_upper_plate 3 CONE
+    params 0 0 0.784314 1 0.7
+    material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+    transform 1 0 0 0 0 1 0 0 0 0 1 0 0 0 -0.5 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.92 0 0 0 0 1 0 0 0 0 1.2 0 0 0 0 1
+    inherit_parent_scale 0
+      object Body50 1 CONE
+      params 0 0 0.784314 1 0.7
+      material 0.4 0.4 0.4 0.4 0.5 0.5 0.5 0.5 0.6 0.6 0.6 0.6 10
+      transform 1 0 0 0 0 1 0 0 0 0 1 0 -0.0301537 7.64476e-09 1.12899 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.9 0 0 0 0 1 0 0 0 0 0.94 0 0 0 0 1
+      inherit_parent_scale 0
+      endobject
+    endobject
+  endobject
+endobject
